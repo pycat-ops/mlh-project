@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+live/.venv/
+live/.env
+**/__pycache__/
+*.pyc
+resources/
+node_modules/
+.vscode/
+Witness-akyourowngames/
